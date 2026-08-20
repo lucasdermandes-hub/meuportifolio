@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+
+  background:
+    radial-gradient(
+      circle at 15% 20%,
+      rgba(0, 229, 255, 0.35),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 85% 30%,
+      rgba(139, 92, 246, 0.35),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 50% 100%,
+      rgba(0, 119, 255, 0.3),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #020617 0%,
+      #0f172a 45%,
+      #111827 100%
+    );
+
+  background-attachment: fixed;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+header {
+  padding: 20px 40px 0;
+  position: relative;
+  z-index: 10;
+}
+
+header h1 {
+  margin: 0 0 25px;
+  font-size: 36px;
+  color: white;
+}
+
+.menu {
+  margin: 0;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  list-style: none;
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 15px;
+  border: 1px solid rgba(0, 229, 255, 0.25);
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.35),
+    0 0 20px rgba(0, 229, 255, 0.08);
+  position: relative;
+  z-index: 10;
+}
+
+.menu a {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #00e5ff;
+  text-shadow:
+    0 0 10px rgba(0, 229, 255, 0.7);
+}
+
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 0;
+  height: 2px;
+  background: #00e5ff;
+  box-shadow:
+    0 0 8px #00e5ff;
+  transition: width 0.3s;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+main {
+  margin: 35px 8px 20px;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.35);
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+footer {
+  width: 100%;
+  box-sizing: border-box;
+  background: #020617;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: auto;
+  border-top: 1px solid rgba(0, 229, 255, 0.2);
+  position: relative;
+  z-index: 10;
+  box-shadow:
+    0 -5px 20px rgba(0, 0, 0, 0.25);
+}
